@@ -4,7 +4,7 @@
 
 EYL is a home rental platform for Delhi NCR with zero brokerage. People can find a home, book a viewing, pay to reserve it, send their documents and get help after moving in, all in one app.
 
-I'm the founder. I designed the product and directed its build with AI coding agents, mainly Claude Code. The product code is private, so this page covers the decisions, the engineering problems and the results.
+I'm the founder. I designed the product, directed its build and tested it on real phones, with the help of Claude Code. The product code is private, so this page covers the decisions, the engineering problems and the results.
 
 ## At a glance
 
@@ -84,6 +84,16 @@ One backend serves every product, so the rules for prices, holds and bookings li
 **Symptom:** opening a home felt slow.
 **Measured on a Pixel 10a:** the first frames took 75 to 80 ms before the fix, and 9 to 31 ms after.
 
+### Fields hidden by the keyboard
+
+**Symptom:** on sign-in and sign-up, the keyboard covered the box people were typing in.  
+**Fix:** the photos shrink to a strip when the keyboard opens, and the form scrolls the active box into view.
+
+### No password to reset
+
+**Symptom:** people who joined with Google never had a password, so the usual reset did not fit them.  
+**Fix:** the first version let them set one in the app. The next replaced it with one button that emails a link to choose a password.
+
 ## Search and AI search
 
 SEO work began on 30 October 2026: an audit, structured data, local renting guides, clearer titles, business listings and links.
@@ -109,4 +119,4 @@ These are early numbers from a small base.
 3. **Test it on a real phone.**
 4. **Send it back with evidence:** a screenshot, a measurement or exact steps.
 
-Most commits in the Android app are co-authored with Claude. The product decisions, design and testing are mine.
+The product decisions, design and testing are mine. The app is built with the help of Claude Code.
