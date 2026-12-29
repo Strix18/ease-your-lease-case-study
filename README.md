@@ -4,7 +4,7 @@
 
 EYL is a home rental platform for Delhi NCR with zero brokerage. People can find a home, book a viewing, pay to reserve it, send their documents and get help after moving in, all in one app.
 
-I'm the founder. I designed the product, directed its build and tested it on real phones, with the help of Claude Code. The product code is private, so this page covers the decisions, the engineering problems and the results.
+I'm the co-founder and CTO. I designed the product, directed its build and tested it on real phones. The product code is private, so this page covers the decisions, the engineering problems and the results.
 
 ## At a glance
 
@@ -119,4 +119,4 @@ These are early numbers from a small base.
 3. **Test it on a real phone.**
 4. **Send it back with evidence:** a screenshot, a measurement or exact steps.
 
-The product decisions, design and testing are mine. The app is built with the help of Claude Code.
+The product decisions, design and testing are mine.
